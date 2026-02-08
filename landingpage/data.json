@@ -1,0 +1,296 @@
+{
+  "site": {
+    "titulo": "The Tower Idiomas",
+    "descricao": "Aulas presenciais, online e híbridas"
+  },
+  "hero": {
+    "titulo_desktop": "Aprenda Inglês de verdade do zero à fluência",
+    "titulo_mobile": "Aprenda<br>Inglês de<br>verdade<br>do zero<br>à fluência",
+    "descricao": "Desenvolva conversação real, participe de eventos, aprenda com livros exclusivos e evolua do básico à fluência com um método criado para garantir resultados.",
+    "cta": "Agende sua Aula Experimental Gratuita",
+    "whatsapp": "5519992300116",
+    "whatsappMessage": "Olá! Gostaria de agendar uma aula experimental gratuita."
+  },
+  "modalidades": {
+    "titulo": "Modalidades de Ensino",
+    "itens": [
+      {
+        "icone": "monitor",
+        "titulo": "Presencial",
+        "descricao": "Aulas presenciais em sala equipada, ideal para quem gosta de interação direta e prática real."
+      },
+      {
+        "icone": "wifi",
+        "titulo": "Online",
+        "descricao": "Aulas online com a mesma qualidade do presencial. Conforto, praticidade e acompanhamento completo."
+      },
+      {
+        "icone": "repetir",
+        "titulo": "Híbrido",
+        "descricao": "Flexibilidade total para alternar entre presencial e online sempre que precisar."
+      }
+    ]
+  },
+  "tiposDeAulas": {
+    "titulo": "Tipos de Aula",
+    "particular": {
+      "titulo": "Aula Particular",
+      "descricao": "Aulas individuais com foco total no seu ritmo e objetivo."
+    },
+    "grupo": {
+      "titulo": "Aula em Grupo",
+      "descricao": "Turmas pequenas para garantir interação, conversação e acompanhamento próximo."
+    },
+    "horarios": {
+      "subtitulo": "Segunda a sexta-feira",
+      "duracao": "80 minutos por semana",
+      "turmas": [
+        { "nome": "Turma 1", "horario": "19h às 20h20" },
+        { "nome": "Turma 2", "horario": "20h30 às 21h50" }
+      ]
+    },
+    "vantagens": [
+      "Aulas online ou presenciais",
+      "Livros da metodologia gratuitamente",
+      "+700 livros físicos para empréstimo",
+      "Eventos mensais de conversação",
+      "Passeios interativos na vida real"
+    ]
+  },
+  "metodologia": {
+    "titulo": "Os 7 Livros da Jornada",
+    "subtitulo": "Do zero absoluto até a fluência completa. Estrutura progressiva que realmente funciona.",
+    "banner": {
+      "tag": "✨ Aprenda de forma natural e progressiva",
+      "titulo": "Metodologia Baseada em Evolução Constante",
+      "subtitulo": "A fusão perfeita entre prática, conversação e desenvolvimento progressivo — guiando você até a fluência",
+      "ctaPrimario": "Ver Metodologia >",
+      "ctaSecundario": "Módulos"
+    },
+    "diferenciais": {
+      "titulo": "Nossa Metodologia",
+      "subtitulo": "Uma experiência completa baseada em prática, estrutura e imersão real.",
+      "itens": [
+        {
+          "classeIcone": "icone-rosa",
+          "titulo": "Estrutura Progressiva",
+          "descricao": "Do iniciante ao avançado. 7 livros planejados para entregar evolução real, desde o nivelamento até debates complexos."
+        },
+        {
+          "classeIcone": "icone-azul",
+          "titulo": "Imersão Gradual",
+          "descricao": "Conversação desde o início, com aumento gradual de 50% até aulas praticamente 100% em inglês."
+        },
+        {
+          "classeIcone": "icone-laranja",
+          "titulo": "Recursos Complementares",
+          "descricao": "Histórias, músicas e estruturas gramaticais focadas em conversação real do dia a dia."
+        },
+        {
+          "classeIcone": "icone-roxo",
+          "titulo": "Debates e Fluência",
+          "descricao": "Discussões sobre temas complexos e atuais, desenvolvendo argumentação e vocabulário avançado."
+        }
+      ]
+    },
+    "livros": [
+      {
+        "numLivro": "0",
+        "titulo": "Nivelamento",
+        "duracao": "2,5 - 3 meses",
+        "nivel": "100% Português",
+        "descricao": "Garantir que todos tenham o mesmo nível inicial. Verbos mais usados, comandos simples e preparação para aulas em inglês.",
+        "cor": "#6A00FF",
+        "icone": "pilha"
+      },
+      {
+        "numLivro": "1",
+        "titulo": "Primeira Imersão",
+        "duracao": "3 - 4 meses",
+        "nivel": "50% → 85% Inglês",
+        "descricao": "Introdução ao listening e conversação. Frases do dia a dia e comunicação básica natural.",
+        "cor": "#2D5BFF",
+        "icone": "chat"
+      },
+      {
+        "numLivro": "2",
+        "titulo": "Leitura e Pronúncia",
+        "duracao": "3 - 4 meses",
+        "nivel": "70% - 80% Inglês",
+        "descricao": "Histórias infantis e músicas. 60 min conversação + 20 min gramática. Pronúncia correta e sistemática.",
+        "cor": "#00C9A7",
+        "icone": "livro"
+      },
+      {
+        "numLivro": "3",
+        "titulo": "Conversação Avançada",
+        "duracao": "4 - 5 meses",
+        "nivel": "100% Inglês",
+        "descricao": "Free conversation. Vocabulário complexo, 65-70 min conversação + 10 min gramática. Preparação para debates.",
+        "cor": "#00D26A",
+        "icone": "volume"
+      },
+      {
+        "numLivro": "4",
+        "titulo": "Início dos Debates",
+        "duracao": "4 - 5 meses",
+        "nivel": "100% Inglês",
+        "descricao": "Debates sobre temas complexos: aborto, maioridade penal, capitalismo vs socialismo, eutanásia.",
+        "cor": "#FF7A00",
+        "icone": "balao"
+      },
+      {
+        "numLivro": "5",
+        "titulo": "Debates Avançados",
+        "duracao": "4 - 5 meses",
+        "nivel": "100% Inglês",
+        "descricao": "Aprofundamento em debates. Sustentação de opiniões complexas e vocabulário avançado.",
+        "cor": "#FF2E63",
+        "icone": "pulso"
+      },
+      {
+        "numLivro": "6",
+        "titulo": "Fluência & Negócios",
+        "duracao": "4 - 5 meses",
+        "nivel": "100% Inglês",
+        "descricao": "Fluência consolidada. Projetos práticos: empresas, ONGs, campanhas e apresentações profissionais.",
+        "cor": "#F50057",
+        "icone": "maleta"
+      }
+    ]
+  },
+  "eventos": {
+    "titulo": "Eventos para Praticar Inglês na Vida Real",
+    "itens": [
+      {
+        "titulo": "Conversação Mensal",
+        "descricao": "Todo último domingo do mês, das 13h às 17h30. Encontro para alunos a partir da metade do módulo 2: jogos interativos e atividades guiadas que transformam vocabulário em conversa real. Espaço seguro, divertido e 100% em inglês.",
+        "tag": "Último domingo",
+        "imagem": "./landingpage/assets/img/ConversacaoMensal.jpg"
+      },
+      {
+        "titulo": "Passeios Interativos",
+        "descricao": "Hopi Hari, Taquaral, museus, eventos culturais e muito mais. Vivemos experiências reais onde o inglês é o único idioma permitido. Imersão total na prática.",
+        "tag": "100% English",
+        "imagem": "./landingpage/assets/img/PasseiosInterativos.jpg"
+      }
+    ]
+  },
+  "planos": {
+    "tituloGeral": "Planos e Valores",
+    "whatsapp": "5519992300116", 
+    "msgGrupo": "Olá! Tenho interesse no Plano Aulas em Grupo e gostaria de mais informações.",
+    "msgParticular": "Olá! Tenho interesse nas Aulas Particulares e gostaria de mais informações.",
+    "grupo": {
+      "titulo": "Aulas em Grupo",
+      "preco": "149,90",
+      "vantagens": [
+        "1 aula por semana",
+        "80 minutos por aula",
+        "Online ou presencial",
+        "Material gratuito",
+        "+700 livros para empréstimo",
+        "Eventos mensais inclusos",
+        "Passeios interativos"
+      ]
+    },
+    "particulares": {
+      "titulo": "Aulas Particulares",
+      "itens": [
+        { "frequencia": "1x por semana", "preco": "399,90", "popular": false },
+        { "frequencia": "2x por semana", "preco": "779,90", "popular": true },
+        { "frequencia": "3x por semana", "preco": "1.059,90", "popular": false }
+      ]
+    }
+  },
+  "sobre": {
+    "titulo": "Sobre o Professor",
+    "nomeMentor": "Prof. Jefferson",
+    "foto": "./landingpage/assets/img/prof_livro.webp",
+    "tituloIdiomas": "Idiomas Dominados:",
+    "paragrafos": [
+      "Meu nome é Jefferson, tenho 34 anos. Construí uma carreira de 11 anos na IBM Brasil utilizando na prática todas as línguas que ensino.",
+      "Formado em Administração e Geografia, sou apaixonado pelo aprendizado. Aos 17 anos, já fluente em inglês e espanhol, busquei novos desafios. Hoje, falo 6 idiomas entre níveis fluente e avançado.",
+      "Atualmente, lidero mais de 20 turmas e aplico minha vivência corporativa internacional em uma Metodologia Própria, focada em resultados reais."
+    ],
+    "idiomas": [
+      "US",
+      "ES",
+      "DE",
+      "IT",
+      "NL",
+      "BR"
+    ]
+  },
+  "footer": {
+    "descricao": "Aulas presenciais, online e híbridas.",
+    "copyright": "© 2025 The Tower Idiomas – Todos os direitos reservados.",
+    "links": [
+      { "texto": "Home", "url": "#home" },
+      { "texto": "Modalidades", "url": "#modalidades" },
+      { "texto": "Tipos de Aula", "url": "#tipos" },
+      { "texto": "Metodologia", "url": "#metodologia" },
+      { "texto": "Eventos", "url": "#eventos" },
+      { "texto": "Planos", "url": "#planos" },
+      { "texto": "Sobre", "url": "#sobre" } 
+    ],
+    "redesSociais": [
+      { "nome": "Facebook", "url": "https://www.facebook.com/thetoweridiomas" },
+      { "nome": "Instagram", "url": "https://www.instagram.com/thetoweridiomas" }
+    ],
+    "contato": {
+      "telefone": "(19) 99230-0116",
+      "email": "thetoweridiomas@gmail.com",
+      "endereco": "R. Carlos Roberto Pereira, 41 - Jardim Florence I",
+      "cidade": "Campinas - SP, 13059-020"
+    }
+  },
+  "depoimentos": {
+    "titulo": "Resultados Comprovados",
+    "subtitulo": "Veja o que nossos alunos dizem sobre a metodologia e os resultados.",
+    "itens": [
+      {
+        "nome": "Vinicius Marques",
+        "curso": "Aluno(a) Tower",
+        "texto": "Gosto muito das aulas de Inglês. Elas são bem interativas e conseguimos aprender o que se passa. Temos um ótimo professor paciente para ensinar e explica muito bem o conteúdo.",
+        "foto": "./landingpage/assets/img/depo_vinicius.jpg"
+      },
+      {
+        "nome": "Larissa Menezes",
+        "curso": "Aluno(a) Tower",
+        "texto": "Estou amando as aulas de inglês! São bem explicativas e dinâmicas. Um método muito interessante e estou tendo facilidade em aprender, falar e entender o idioma. SUPER RECOMENDO!!!! (Cada dia mais me apaixono pelo idioma!!!!!)",
+        "foto": "./landingpage/assets/img/depo_larissa.jpg"
+      },
+      {
+        "nome": "Gusttavo Snaydr",
+        "curso": "Aluno(a) Tower",
+        "texto": "Que Profissional, alta qualidade de ensino e metodologia incrível para aprender inglês rápido e eficiente. Indico com certeza e agradeço por ser tão maravilhoso com os alunos.",
+        "foto": "./landingpage/assets/img/depo_gusttavo.jpg"
+      },
+      {
+        "nome": "Daniel Junior",
+        "curso": "Aluno(a) Tower",
+        "texto": "As aulas são muito bem explicadas. Professor totalmente paciente, sábio na hora de ensinar, fazendo com que até as pessoas com dificuldades de aprendizado consigam compreender...",
+        "foto": "./landingpage/assets/img/depo_daniel.jpg"
+      },
+      {
+        "nome": "Gabriel Carvalho",
+        "curso": "Aluno(a) Tower",
+        "texto": "Ótimas aulas, dinâmicas e interativas com um método excelente de ensino, rápido e fácil. Um professor muito bom também. Sabe explicar e ensinar muito bem.",
+        "foto": "./landingpage/assets/img/depo_gabriel.jpg"
+      },
+      {
+        "nome": "Cristina Almeida",
+        "curso": "Aluno(a) Tower",
+        "texto": "Eu só tenho a Agradecer meu professor, um profissional de Línguas exemplar e competente, ele é realmente incrível e sua metodologia é maravilhosa...",
+        "foto": "./landingpage/assets/img/depo_cristina.jpg"
+      }
+    ]
+  },
+  "sistema": {
+    "titulo": "The Tower Project",
+    "subtitulo": "Plataforma Web de Gestão de<br>Alunos e Finanças",
+    "textoBotao": "Acessar Plataforma",
+    "linkUrl": "../frontend/login.html"
+  }
+}
